@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduConnect | Login / Sign-Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">EduConnect</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="auth.html" class="active">Login / Sign-Up</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main-wrapper">
+    <h2 class="section-title">Login / Create Account</h2>
+    <p class="section-subtitle">Use the forms below.</p>
+
+    <div class="auth-container">
+        <!-- Login Box -->
+        <div class="auth-box">
+            <h3 class="auth-title">Login</h3>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" name="loginEmail" placeholder="Enter your email">
+                    <span id="loginEmailError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="loginPassword" placeholder="Enter your password">
+                    <span id="loginPasswordError" class="error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+        </div>
+
+        <!-- Sign-Up Box -->
+        <div class="auth-box">
+            <h3 class="auth-title">Sign-Up</h3>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" name="signupName" placeholder="Enter your full name">
+                    <span id="signupNameError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" name="signupEmail" placeholder="Enter your email">
+                    <span id="signupEmailError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" name="signupPassword" placeholder="Create a password">
+                    <span id="signupPasswordError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupConfirmPassword">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword" name="signupConfirmPassword" placeholder="Re-enter password">
+                    <span id="signupConfirmPasswordError" class="error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-outline">Create Account</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2025 EduConnect. Front-end validation demo.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
